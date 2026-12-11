@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b16">
+  <meta name="description" content="VERIQ (VRQ) is an Ethereum-based digital verification project exploring business verification, AI-assisted media authenticity analysis and cryptographic verification services.">
+  <meta name="author" content="VERIQ">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VERIQ — Digital Verification Ecosystem">
+  <meta property="og:description" content="Official VERIQ project information, Ethereum token details, development roadmap, team profiles and documentation.">
+  <meta property="og:url" content="https://sarafiha52-lang.github.io/coinveriq.github.io/">
+  <link rel="canonical" href="https://sarafiha52-lang.github.io/coinveriq.github.io/">
+  <link rel="icon" type="image/svg+xml" href="veriq.svg">
+  <title>VERIQ | Digital Verification Ecosystem</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg:#070b16; --surface:#0c1425; --surface2:#101d33;
+      --line:rgba(148,163,184,.17); --text:#f4f8ff; --muted:#a8b4c7;
+      --blue:#48b9ff; --cyan:#5ce1e6; --green:#72dfb1;
+      --max:1160px; --radius:20px; --shadow:0 20px 60px rgba(0,0,0,.25);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(35,113,180,.14),transparent 38%),var(--bg);color:var(--text);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    img{max-width:100%;display:block}
+    .container{width:min(var(--max),calc(100% - 40px));margin-inline:auto}
+    .muted{color:var(--muted)}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#9bdcff;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:22px;height:1px;background:var(--cyan)}
+    .section{padding:94px 0;border-top:1px solid var(--line)}
+    .section-head{max-width:720px;margin-bottom:34px}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-size:clamp(2.7rem,7vw,5.3rem);line-height:1.02;letter-spacing:-.055em;margin:20px 0}
+    h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.1;letter-spacing:-.035em;margin:12px 0}
+    h3{font-size:1.12rem;line-height:1.3;margin-bottom:10px}
+    p{color:var(--muted)}
+    .gradient{background:linear-gradient(100deg,#fff 10%,#8ed8ff 60%,#7be7e1);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:47px;padding:11px 18px;border-radius:12px;border:1px solid var(--line);font-weight:750;transition:.2s ease;cursor:pointer}
+    .btn:hover{transform:translateY(-2px);border-color:rgba(72,185,255,.65)}
+    .btn-primary{background:linear-gradient(110deg,#178bd4,#26b8cb);color:#03101c;border:0}
+    .btn-secondary{background:rgba(255,255,255,.035)}
+    .btn-small{min-height:39px;padding:8px 12px;font-size:.88rem}
+    .topbar{position:sticky;top:0;z-index:50;background:rgba(7,11,22,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:1.3rem;letter-spacing:.18em}
+    .brand img{width:38px;height:38px;object-fit:contain}
+    .nav-links{display:flex;align-items:center;gap:23px}
+    .nav-links a{font-size:.88rem;color:#c6d2e3;font-weight:650}
+    .nav-links a:hover{color:var(--cyan)}
+    .nav-cta{padding:9px 14px;border-radius:10px;border:1px solid rgba(72,185,255,.4);color:#a9e2ff!important}
+    .menu-toggle{display:none;background:transparent;color:white;border:1px solid var(--line);border-radius:10px;padding:8px 11px}
+    .hero{padding:105px 0 86px;overflow:hidden;position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}
+    .hero-copy{max-width:690px}
+    .hero-copy>p{font-size:1.12rem;max-width:640px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .hero-note{font-size:.82rem;margin-top:22px}
+    .hero-panel{position:relative;padding:28px;border:1px solid rgba(100,190,255,.2);border-radius:26px;background:linear-gradient(145deg,rgba(25,54,88,.78),rgba(10,18,33,.92));box-shadow:var(--shadow)}
+    .orb{width:150px;height:150px;margin:6px auto 25px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#8ce9ff,#218bc9 40%,#102b4a 72%);box-shadow:0 0 70px rgba(55,180,245,.24),inset 0 0 30px rgba(255,255,255,.2)}
+    .orb span{font-size:2.1rem;font-weight:950;letter-spacing:.1em;color:#041322}
+    .panel-label{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#8eb8d7;font-weight:800}
+    .panel-row{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-top:1px solid var(--line);font-size:.9rem}
+    .panel-row strong{color:#eaf7ff;text-align:right}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+    .stat{padding:16px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}
+    .stat strong{display:block;font-size:1.18rem;color:white}
+    .stat span{font-size:.78rem;color:var(--muted)}
+    .notice{padding:15px 17px;border:1px solid rgba(92,225,230,.22);border-radius:13px;background:rgba(92,225,230,.055);color:#c9e9ef;font-size:.88rem}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{padding:25px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(150deg,rgba(16,29,51,.88),rgba(10,17,31,.92));box-shadow:0 12px 35px rgba(0,0,0,.12)}
+    .card p:last-child{margin-bottom:0}
+    .icon-box{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:rgba(72,185,255,.12);border:1px solid rgba(72,185,255,.2);color:#8cdbff;font-weight:900;margin-bottom:19px}
+    .tag{display:inline-flex;align-items:center;padding:4px 9px;border:1px solid rgba(92,225,230,.22);border-radius:999px;color:#9ce8e5;font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+    .contract-box{padding:26px;border:1px solid rgba(72,185,255,.25);border-radius:22px;background:linear-gradient(140deg,rgba(18,48,78,.65),rgba(12,20,37,.9))}
+    .address{overflow-wrap:anywhere;color:#b9e6ff;font: .9rem/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;margin:10px 0 17px}
+    .contract-actions{display:flex;flex-wrap:wrap;gap:10px}
+    .token-table{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+    .token-item{padding:16px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.025)}
+    .token-item span{display:block;color:var(--muted);font-size:.78rem}
+    .token-item strong{display:block;margin-top:5px;font-size:1rem;overflow-wrap:anywhere}
+    .roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .phase{position:relative;padding:22px;border:1px solid var(--line);border-radius:17px;background:rgba(255,255,255,.025)}
+    .phase-no{font-size:.74rem;letter-spacing:.12em;color:#83d7ff;font-weight:900}
+    .phase .tag{margin-top:10px}
+    .founder-top{display:flex;align-items:center;gap:14px;margin-bottom:15px}
+    .avatar{width:48px;height:48px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(135deg,#167cb9,#37c5c9);color:#031322;font-weight:950}
+    .founder-top h3{margin:0}
+    .role{font-size:.75rem;color:#89d9ff;font-weight:850;letter-spacing:.12em}
+    .socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}
+    .socials a{font-size:.83rem;color:#a8dfff;border-bottom:1px solid rgba(168,223,255,.3)}
+    .resource-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .resource{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:17px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}
+    .resource strong{display:block}
+    .resource small{display:block;color:var(--muted);margin-top:3px}
+    .resource a{color:#9bdcff;font-weight:750;font-size:.85rem;white-space:nowrap}
+    .faq details{padding:18px 0;border-bottom:1px solid var(--line)}
+    .faq summary{cursor:pointer;font-weight:750}
+    .faq details p{margin:12px 0 0}
+    .footer{padding:40px 0 30px;border-top:1px solid var(--line);background:#050914}
+    .footer-top{display:flex;justify-content:space-between;gap:25px;align-items:flex-start}
+    .footer-links{display:flex;flex-wrap:wrap;gap:15px;color:var(--muted);font-size:.86rem}
+    .copyright{border-top:1px solid var(--line);margin-top:28px;padding-top:20px;color:#77869b;font-size:.8rem}
+    .smallprint{font-size:.8rem;color:#8291a6}
+    :focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:35px}.hero-panel{max-width:600px}.grid-3,.roadmap{grid-template-columns:repeat(2,1fr)}.token-table{grid-template-columns:repeat(2,1fr)}.nav-links{gap:13px}.nav-links a{font-size:.8rem}}
+    @media(max-width:700px){
+      .container{width:min(100% - 30px,var(--max))}.section{padding:70px 0}.hero{padding:75px 0 65px}
+      .menu-toggle{display:inline-flex}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 22px 22px;background:#080e1c;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
+      .nav-links.open{display:flex}.nav-links a{padding:11px 4px;font-size:.95rem}.nav-cta{text-align:center;margin-top:8px}
+      .grid-3,.grid-2,.roadmap,.resource-list{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.footer-top{flex-direction:column}
+      .token-table{grid-template-columns:1fr 1fr}.hero-panel{padding:21px}
+    }
+    @media(max-width:380px){.token-table,.stats{grid-template-columns:1fr}.brand{font-size:1.1rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="VERIQ home"><img src="veriq.svg" alt="VERIQ logo"><span>VERIQ</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#token">Token</a><a href="#utility">Utility</a><a href="#technology">Technology</a>
+      <a href="#roadmap">Roadmap</a><a href="#team">Team</a><a href="#resources">Resources</a>
+      <a class="nav-cta" href="VERIQ%20Whitepaper%20(5).pdf" target="_blank" rel="noopener noreferrer">Whitepaper ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Ethereum-based digital verification project</span>
+        <h1>Building Trust in the <span class="gradient">Digital World.</span></h1>
+        <p>VERIQ (VRQ) is an Ethereum-based project exploring digital business verification, AI-assisted media authenticity analysis and future cryptographic verification services. Its long-term objective is to support transparency and more informed digital interactions.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#token">Explore VRQ Token <span>→</span></a>
+          <a class="btn btn-secondary" href="VERIQ%20Whitepaper%20(5).pdf" target="_blank" rel="noopener noreferrer">Read Whitepaper ↗</a>
+        </div>
+        <p class="hero-note">VERIQ is an early-stage project. Proposed products and services are not represented as currently operational unless explicitly stated.</p>
+        <div class="stats">
+          <div class="stat"><strong>Ethereum</strong><span>Blockchain network</span></div>
+          <div class="stat"><strong>ERC-20</strong><span>Token standard</span></div>
+          <div class="stat"><strong>VRQ</strong><span>Token symbol</span></div>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="VERIQ project snapshot">
+        <div class="orb"><span>VRQ</span></div>
+        <div class="panel-label">Project snapshot</div>
+        <div class="panel-row"><span class="muted">Project</span><strong>VERIQ</strong></div>
+        <div class="panel-row"><span class="muted">Network</span><strong>Ethereum Mainnet</strong></div>
+        <div class="panel-row"><span class="muted">Token standard</span><strong>ERC-20</strong></div>
+        <div class="panel-row"><span class="muted">Primary direction</span><strong>Digital verification</strong></div>
+        <div class="notice" style="margin-top:17px">Always verify token details directly against the blockchain contract. Website information is provided for project reference.</div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="token">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">On-chain reference</span><h2>Official Token Information</h2><p>Technical information published by the VERIQ project for the VRQ token. Confirm contract-level details independently on Ethereum before interacting with the token.</p></div>
+      <div class="contract-box">
+        <div class="panel-label">Ethereum smart contract address</div>
+        <div class="address" id="contractAddress">0xFa3Fa8BD0D10B028C5306d8e24d8Af4B20d14358</div>
+        <div class="contract-actions">
+          <button class="btn btn-primary btn-small" id="copyContract" type="button">Copy contract address</button>
+          <a class="btn btn-secondary btn-small" href="https://etherscan.io/address/0xFa3Fa8BD0D10B028C5306d8e24d8Af4B20d14358" target="_blank" rel="noopener noreferrer">View on Etherscan ↗</a>
+        </div>
+      </div>
+      <div class="token-table" aria-label="VRQ token specifications">
+        <div class="token-item"><span>Project name</span><strong>VERIQ</strong></div>
+        <div class="token-item"><span>Token name</span><strong>Veriq</strong></div>
+        <div class="token-item"><span>Token symbol</span><strong>VRQ</strong></div>
+        <div class="token-item"><span>Blockchain</span><strong>Ethereum Mainnet</strong></div>
+        <div class="token-item"><span>Token standard</span><strong>ERC-20</strong></div>
+        <div class="token-item"><span>Declared total supply</span><strong>190,000,000 VRQ</strong></div>
+        <div class="token-item"><span>Decimals</span><strong>18</strong></div>
+        <div class="token-item"><span>Contract</span><strong>Ethereum</strong></div>
+      </div>
+      <p class="smallprint" style="margin-top:16px">The total supply shown above is the project's published figure. Please confirm the live supply, source-code status and contract functions on Etherscan. Circulating supply, allocation percentages and vesting details are not stated here because independently confirmed figures have not been provided.</p>
+    </div>
+  </section>
+
+  <section class="section" id="utility">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Proposed ecosystem</span><h2>VERIQ Token Utility</h2><p>The following are intended use cases and development directions. They should not be interpreted as live services or guaranteed token benefits.</p></div>
+      <div class="grid-3">
+        <article class="card"><div class="icon-box">01</div><span class="tag">Planned</span><h3>Business Verification</h3><p>VERIQ aims to develop a verification framework for eligible online stores and e-commerce businesses. A proposed VERIQ Verified Badge could identify businesses that have completed a published review process, with clear scope, validity and appeal procedures.</p></article>
+        <article class="card"><div class="icon-box">02</div><span class="tag">Research / planned</span><h3>AI Media Authenticity</h3><p>The project intends to research AI-assisted methods for assessing potentially synthetic, manipulated or digitally altered media. Results would be presented with limitations rather than as absolute proof of authenticity.</p></article>
+        <article class="card"><div class="icon-box">03</div><span class="tag">Planned</span><h3>Cryptographic Verification</h3><p>Future services may explore cryptographic techniques for recording and checking digital evidence, integrity information and verification records.</p></article>
+      </div>
+      <div class="notice" style="margin-top:18px"><strong>Token utility disclosure:</strong> No staking yield, investment return, discount, reward or guaranteed benefit is promised by this website. Any future VRQ utility will depend on released products and separately published terms.</div>
+    </div>
+  </section>
+
+  <section class="section" id="technology">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Technical direction</span><h2>Technology & Research</h2><p>VERIQ's proposed technology areas combine public blockchain infrastructure with research into digital verification methods.</p></div>
+      <div class="grid-2">
+        <article class="card"><div class="icon-box">ETH</div><h3>Blockchain Infrastructure</h3><p>The VRQ token is presented as an Ethereum-based ERC-20 asset. Ethereum's public ledger allows users to inspect published contract data and transactions using independent blockchain tools.</p></article>
+        <article class="card"><div class="icon-box">AI</div><h3>AI Media Analysis</h3><p>VERIQ's research direction includes methods for assessing synthetic and manipulated media. Any future analysis system will need transparent performance testing, limitations and clear user-facing explanations.</p></article>
+        <article class="card"><div class="icon-box">CR</div><h3>Cryptographic Methods</h3><p>Potential research includes cryptographic techniques for integrity checks and tamper-evident verification records. These services remain subject to future design and implementation.</p></article>
+        <article class="card"><div class="icon-box">Q+</div><h3>Quantum-AI Research Direction</h3><p>VERIQ also explores possible intersections between quantum-computing concepts and AI-based verification. This is a research direction, not a claim that an operational quantum verification product currently exists.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="roadmap">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Development plan</span><h2>Project Roadmap</h2><p>Indicative development stages. Timelines and deliverables may change as the project develops.</p></div>
+      <div class="roadmap">
+        <article class="phase"><div class="phase-no">PHASE 01</div><h3>Token Foundation</h3><p>Project foundation, ERC-20 token creation and Ethereum Mainnet deployment.</p><span class="tag">Token deployed — verify on-chain</span></article>
+        <article class="phase"><div class="phase-no">PHASE 02</div><h3>Business Verification</h3><p>Research verification criteria, business application requirements, review standards and badge lifecycle.</p><span class="tag">Planned</span></article>
+        <article class="phase"><div class="phase-no">PHASE 03</div><h3>AI Media Authenticity</h3><p>Research and testing of AI-assisted image and media analysis components.</p><span class="tag">Planned</span></article>
+        <article class="phase"><div class="phase-no">PHASE 04</div><h3>Cryptographic Services</h3><p>Explore cryptographic integrity checks and digital authenticity records.</p><span class="tag">Planned</span></article>
+        <article class="phase"><div class="phase-no">PHASE 05</div><h3>Ecosystem Integrations</h3><p>Potential API development, platform integrations and enterprise-facing verification tools.</p><span class="tag">Planned</span></article>
+        <article class="phase"><div class="phase-no">PHASE 06</div><h3>Ecosystem Expansion</h3><p>Evaluate additional verification services and ecosystem participation mechanisms.</p><span class="tag">Planned</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="team">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">People behind the project</span><h2>Project Founders</h2><p>Public founder profiles and project contact information.</p></div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="founder-top">
+            <img src="assets/founder1.png" alt="Ammar Hyder - Founder of VERIQ" width="88" height="88" loading="lazy" style="width:88px;height:88px;object-fit:cover;border-radius:16px;border:1px solid var(--line)">
+            <div><h3>Ammar Hyder</h3><div class="role">FOUNDER</div></div>
+          </div>
+          <p>Founder of VERIQ, contributing to the project's vision, strategic direction and development of its digital verification ecosystem.</p>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/ammar-hyder-9b4118431/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://www.instagram.com/m_a_r_r__hyder_r/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="founder-top">
+            <img src="assets/founder2.png" alt="Taha Umer - Co-Founder of VERIQ" width="88" height="88" loading="lazy" style="width:88px;height:88px;object-fit:cover;border-radius:16px;border:1px solid var(--line)">
+            <div><h3>Taha Umer</h3><div class="role">CO-FOUNDER</div></div>
+          </div>
+          <p>Co-Founder of VERIQ, contributing to the project's innovation, development and long-term ecosystem growth.</p>
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/taha-umer24556644/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://www.instagram.com/taha_says_24/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+          </div>
+        </article>
+      </div>
+      <p class="smallprint" style="margin-top:16px">Founder profile links are provided as public contact references. They do not imply endorsement by LinkedIn, Instagram or any other third party.</p>
+    </div>
+  </section>
+
+  <section class="section" id="resources">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Official references</span><h2>Project Information & Resources</h2><p>Use these links to review VERIQ's published project information and independently inspect the token contract.</p></div>
+      <div class="resource-list">
+        <div class="resource"><div><strong>Official Website</strong><small>VERIQ project homepage</small></div><a href="https://sarafiha52-lang.github.io/coinveriq.github.io/" target="_blank" rel="noopener noreferrer">Open ↗</a></div>
+        <div class="resource"><div><strong>GitHub Repository</strong><small>Public website source repository</small></div><a href="https://github.com/sarafiha52-lang/coinveriq.github.io" target="_blank" rel="noopener noreferrer">View ↗</a></div>
+        <div class="resource"><div><strong>Ethereum Contract</strong><small>VRQ contract record on Etherscan</small></div><a href="https://etherscan.io/address/0xFa3Fa8BD0D10B028C5306d8e24d8Af4B20d14358" target="_blank" rel="noopener noreferrer">Inspect ↗</a></div>
+        <div class="resource"><div><strong>Project Whitepaper</strong><small>Project concept and documentation</small></div><a href="VERIQ%20Whitepaper%20(5).pdf" target="_blank" rel="noopener noreferrer">Read ↗</a></div>
+        <div class="resource"><div><strong>Official Project Email</strong><small>For project-related enquiries</small></div><a href="mailto:veriq856@gmail.com">Email ↗</a></div>
+        <div class="resource"><div><strong>Official Token Logo</strong><small>veriq.svg — original project asset</small></div><a href="https://raw.githubusercontent.com/sarafiha52-lang/coinveriq.github.io/main/veriq.svg" target="_blank" rel="noopener noreferrer">View SVG ↗</a></div>
+      </div>
+      <div class="notice" style="margin-top:18px">VERIQ is an independent project. References to Etherscan, GitHub, Ethereum, LinkedIn and Instagram are for identification and verification only and do not imply endorsement, certification or partnership.</div>
+    </div>
+  </section>
+
+  <section class="section faq" id="disclosures">
+    <div class="container">
+      <div class="section-head"><span class="eyebrow">Clarity & limitations</span><h2>Important Disclosures</h2><p>Information to help visitors understand what is currently stated and what remains under development.</p></div>
+      <details><summary>Are all VERIQ services currently live?</summary><p>No. Business verification, AI media analysis, cryptographic verification services and quantum-AI research applications are proposed or under development. This website does not claim they are fully operational.</p></details>
+      <details><summary>Does VRQ guarantee profits or returns?</summary><p>No. VERIQ does not promise investment returns, token price appreciation, staking yields or guaranteed rewards through this website. Digital assets involve substantial risk and users should make independent assessments.</p></details>
+      <details><summary>Does a VERIQ badge guarantee that a business is safe?</summary><p>No. Any future verification badge would represent only the checks, scope and validity period described in its published criteria. It would not guarantee future conduct, product quality, delivery or freedom from fraud.</p></details>
+      <details><summary>Are token allocation and vesting details published here?</summary><p>No allocation percentages, vesting schedules or treasury-wallet breakdowns are stated on this page. Such details should only be published once they are confirmed and supported by reliable project records.</p></details>
+      <details><summary>Is this website an Etherscan approval or security audit?</summary><p>No. This is the project's own website. It is not an Etherscan endorsement, independent smart-contract audit, regulatory approval or guarantee of token legitimacy.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div><a class="brand" href="#home"><img src="veriq.svg" alt=""><span>VERIQ</span></a><p class="smallprint" style="max-width:430px;margin-top:12px">Exploring digital business verification, media authenticity research and cryptographic verification services.</p></div>
+      <div class="footer-links"><a href="#token">Token</a><a href="#utility">Utility</a><a href="#technology">Technology</a><a href="#roadmap">Roadmap</a><a href="#team">Team</a><a href="#resources">Resources</a><a href="#disclosures">Disclosures</a></div>
+    </div>
+    <div class="copyright">© 2026 VERIQ. All rights reserved. <span style="float:right"><a href="mailto:veriq856@gmail.com">veriq856@gmail.com</a></span><br>Ethereum-based digital verification project. Information may change as development progresses.</div>
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+  });
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  }));
+  const copyButton = document.getElementById('copyContract');
+  const contractAddress = document.getElementById('contractAddress').textContent.trim();
+  copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(contractAddress);
+      copyButton.textContent = 'Copied!';
+    } catch (error) {
+      const field = document.createElement('textarea');
+      field.value = contractAddress;
+      field.setAttribute('readonly', '');
+      field.style.position = 'absolute';
+      field.style.left = '-9999px';
+      document.body.appendChild(field);
+      field.select();
+      const copied = document.execCommand('copy');
+      field.remove();
+      copyButton.textContent = copied ? 'Copied!' : 'Copy manually from address';
+    }
+    window.setTimeout(() => { copyButton.textContent = 'Copy contract address'; }, 2200);
+  });
+</script>
+</body>
+</html>
